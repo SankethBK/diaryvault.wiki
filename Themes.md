@@ -17,6 +17,11 @@ There are a lot of properties used in the `ThemeData` object, but most of them c
 
 ### Contribution Tips
 
+- You can either contribute a new theme or fix any issues in existing themes.
 - Make sure to fine-tune the colors to avoid contrast issues.
 - Don't use images from the internet unless they have a free-to-use license.
 - Use WebP images instead of PNG to avoid increasing the app size.
+
+Sample PR: https://github.com/SankethBK/diaryvault/pull/36
+
+
