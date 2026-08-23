@@ -4,11 +4,12 @@ The whole project is structured using the Domain-Driven Design pattern. You can 
 
 <img src="https://i0.wp.com/resocoder.com/wp-content/uploads/2019/08/Clean-Architecture-Flutter-Diagram.png?w=556&ssl=1" height="500px">
 
-Currently, we have three feature folders:
+Currently, we have four feature folders:
 
 1. **Auth**: Contains all the code related to user authentication, including email and password, PIN, and fingerprint login.
 2. **Notes**: Contains all the code related to CRUD operations for notes.
 3. **Sync**: Contains all the code related to syncing notes to cloud platforms. Currently, we support Google Drive, Dropbox, and Nextcloud.
+4. **Encryption**: Contains all the code related to opt-in, per-note end-to-end encryption - key derivation, key wrapping, the encrypted notes vault, and multi-device passphrase semantics. See [[Encryption]].
 
 You can find more information about each feature on its respective wiki page.
 
